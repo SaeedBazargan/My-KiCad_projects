@@ -1,1 +1,7 @@
+# Ignore all .history folders anywhere in the project
 .history/
+
+# Ignore all lock files anywhere in the project
+*.lck
+*.kicad_pcb.lck
+*.kicad_sch.lck
