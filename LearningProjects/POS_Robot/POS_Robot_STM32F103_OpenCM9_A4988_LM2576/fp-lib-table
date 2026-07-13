@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "A4988Module") (type "KiCad") (uri "/home/sbzrgn/Downloads/A4988Module.pretty") (options "") (descr ""))
+	(lib (name "A4988Module_Footprint") (type "KiCad") (uri "/home/sbzrgn/Downloads/A4988Module/A4988Module_Footprint.pretty") (options "") (descr ""))
+)

@@ -1,0 +1,204 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "6726f001-520c-43aa-bfc5-e3f340d3c7f5")
+	(paper "A4")
+	(title_block
+		(title "POS-Robot")
+		(date "2026-07-10")
+		(company "SaeedBazargan(sbzrgn)")
+		(comment 1 "TosanTechno co.")
+	)
+	(lib_symbols)
+	(sheet
+		(at 15.24 54.61)
+		(size 50.8 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "71c3d595-2172-4e2a-9eb5-b3a66a0e7336")
+		(property "Sheetname" "StepperMotor"
+			(at 15.24 53.8984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "StepperDriver_A4988Module.kicad_sch"
+			(at 15.24 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POS_Robot_STM32F103_OpenCM9_A4988_LM2576"
+				(path "/6726f001-520c-43aa-bfc5-e3f340d3c7f5"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 124.46)
+		(size 50.8 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7ba073d7-0007-4755-8e9c-9c742d18e100")
+		(property "Sheetname" "Power"
+			(at 15.24 123.7484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PowerInput_LM2576Module_Ams1117.kicad_sch"
+			(at 15.24 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POS_Robot_STM32F103_OpenCM9_A4988_LM2576"
+				(path "/6726f001-520c-43aa-bfc5-e3f340d3c7f5"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 16.51)
+		(size 50.8 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a5091d14-ab62-4d26-b018-b7384f8bfb41")
+		(property "Sheetname" "MCU"
+			(at 15.24 15.7984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "STM32F103c8t6_ResetBtn_LED.kicad_sch"
+			(at 15.24 45.0346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POS_Robot_STM32F103_OpenCM9_A4988_LM2576"
+				(path "/6726f001-520c-43aa-bfc5-e3f340d3c7f5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 91.44)
+		(size 50.8 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aa74f67a-f45b-482f-b280-f1b4a6637af4")
+		(property "Sheetname" "Ports"
+			(at 15.24 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PowerPorts_IOports.kicad_sch"
+			(at 15.24 114.8846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "POS_Robot_STM32F103_OpenCM9_A4988_LM2576"
+				(path "/6726f001-520c-43aa-bfc5-e3f340d3c7f5"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
