@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -553,6 +553,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -663,6 +664,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -675,7 +684,7 @@
         "uuid": "6726f001-520c-43aa-bfc5-e3f340d3c7f5"
       }
     ],
-    "used_designators": "F1-2,R1-8,UP1,C1-17,U1-5,D1,A1-3,S1,SW1-2,KCD1,P1-13,#PWR1-69,Y1,T1-9",
+    "used_designators": "F1-2,R1-8,UP1,C1-17,U1-5,D1,A1-3,S1,SW1-2,KCD1,P1-13,T1-9,#PWR1-69,Y1",
     "variants": []
   },
   "sheets": [
