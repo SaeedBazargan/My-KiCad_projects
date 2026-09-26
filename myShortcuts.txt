@@ -1,0 +1,8 @@
+mirror.H -> shift+Y 
+mirror.V -> Y
+properties.sch -> Tab
+properties.pcb -> Tab
+switch_to_next_grid -> G
+switch_to_prev_grid -> shift+G
+drag.sch -> delete(G)
+
