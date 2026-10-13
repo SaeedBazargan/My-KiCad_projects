@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Library for Altium") (type "KiCad") (uri "/media/sbzrgn/Sbzrgn/Robotic/Projects/Altium-Lib/Personal Library/Library for Altium.pretty") (options "") (descr ""))
+)
