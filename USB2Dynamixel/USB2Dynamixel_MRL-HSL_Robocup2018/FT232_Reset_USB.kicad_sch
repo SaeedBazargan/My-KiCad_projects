@@ -3092,77 +3092,38 @@
 		)
 		(uuid "f1bb45ce-baad-4c1e-9f1a-a3a975a1edf4")
 	)
-	(global_label "RXD_FT"
-		(shape input)
-		(at 121.92 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "08b4926f-cb5e-40e6-b0e1-bbb13d21b546")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.6785 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "TXD_En"
-		(shape output)
-		(at 121.92 71.12 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "af2c1fd2-b13c-4634-9686-39a571d6acca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.6179 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "TXD_FT"
+	(hierarchical_label "TXD_FT"
 		(shape output)
 		(at 121.92 40.64 0)
-		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "c8710061-d47c-4fd6-94b8-0c3eb5653155")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 131.3761 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(uuid "05b65a11-8363-4e2a-b6ba-70781fcea97e")
+	)
+	(hierarchical_label "RXD_FT"
+		(shape input)
+		(at 121.92 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
+		(uuid "28a8f918-27d7-4afd-92d8-591596a8607d")
+	)
+	(hierarchical_label "TXD_En"
+		(shape output)
+		(at 121.92 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f5c80e78-83a8-468b-b4ef-31c1d6a2f808")
 	)
 	(symbol
 		(lib_id "Altium:RES 0805 0.125W")
