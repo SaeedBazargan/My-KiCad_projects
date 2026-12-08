@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "e8345644-220f-45ba-8319-5b817f8c74c5")
 	(paper "A5")
+	(title_block
+		(title "StepperDriver_DRV8825_EncoderAS5047_DXL")
+		(date "2026-12-08")
+		(rev "1.0")
+		(company "Saeed Bazargan (Sbzrgn)")
+		(comment 1 "STM32F103c8t6 Microcontroller")
+	)
 	(lib_symbols
 		(symbol "Altium:CAP SMD 0805"
 			(pin_numbers
@@ -2729,9 +2736,48 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 139.7 44.45)
+		(end 195.58 64.77)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 40 40 40 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1a1b7427-ba1d-40e3-9153-bf297c7a3063")
+	)
+	(rectangle
+		(start 128.27 12.7)
+		(end 195.58 40.64)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 40 40 40 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7174dca5-dff3-47d5-929c-0f43140d3570")
+	)
+	(rectangle
+		(start 143.51 68.58)
+		(end 195.58 102.87)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 40 40 40 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e531e847-b1ae-4f7b-8f77-1b9c3f364b3c")
+	)
 	(text "LED"
 		(exclude_from_sim no)
-		(at 187.96 63.5 0)
+		(at 187.96 62.23 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -2742,7 +2788,7 @@
 	)
 	(text "ST-Link"
 		(exclude_from_sim no)
-		(at 153.162 101.092 0)
+		(at 153.162 99.822 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -2753,7 +2799,7 @@
 	)
 	(text "MCU"
 		(exclude_from_sim no)
-		(at 93.218 100.33 0)
+		(at 99.568 100.33 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -2764,7 +2810,7 @@
 	)
 	(text "Crystal"
 		(exclude_from_sim no)
-		(at 186.944 39.116 0)
+		(at 186.944 37.846 0)
 		(effects
 			(font
 				(face "Times New Roman")
@@ -2786,7 +2832,7 @@
 		(uuid "1745ab7c-d322-45d6-821c-7e30b6039fc1")
 	)
 	(junction
-		(at 152.4 21.59)
+		(at 152.4 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2627aafd-5783-41f4-b456-5a44f53779c7")
@@ -2798,13 +2844,13 @@
 		(uuid "26792092-4314-4db1-8868-dbdfe02ad03b")
 	)
 	(junction
-		(at 139.7 21.59)
+		(at 139.7 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "40becdd5-bc50-4ef8-be46-fd0e2b40a8c2")
 	)
 	(junction
-		(at 49.53 19.05)
+		(at 55.88 19.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44cd21ae-1495-46e8-8c11-9786bc062e35")
@@ -2816,7 +2862,7 @@
 		(uuid "452c5d4b-9c44-4fc0-a282-235d09b1c4d8")
 	)
 	(junction
-		(at 167.64 21.59)
+		(at 167.64 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "47835459-8dfa-4910-ac2a-1e00d03de6ee")
@@ -2828,7 +2874,7 @@
 		(uuid "539aeafb-8d36-4953-b527-5dcdfd9d2de5")
 	)
 	(junction
-		(at 52.07 19.05)
+		(at 58.42 19.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54e6f8cd-6e86-4842-a9ee-072278a86c19")
@@ -2846,7 +2892,7 @@
 		(uuid "77117a44-17a7-4c5c-a2f3-a8f46b4c1cf8")
 	)
 	(junction
-		(at 179.07 87.63)
+		(at 179.07 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ac1247b-f539-4454-b6f6-003d033bd0b0")
@@ -2858,7 +2904,7 @@
 		(uuid "7bebefbb-fa5c-4e82-ad47-da42f8822537")
 	)
 	(junction
-		(at 175.26 21.59)
+		(at 175.26 20.32)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8a20851c-da72-4647-b38d-810c299b4d78")
@@ -2888,117 +2934,56 @@
 		(uuid "acc38821-c5df-4045-870a-6cda72b9a41f")
 	)
 	(junction
-		(at 55.88 104.14)
+		(at 62.23 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0f2967b-d083-465b-bcda-0368cd46e78d")
 	)
 	(junction
-		(at 54.61 19.05)
+		(at 60.96 19.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c4de4be9-9c72-4c8f-85a8-3b5fd24f4ce4")
 	)
 	(no_connect
-		(at 36.83 45.72)
+		(at 43.18 45.72)
 		(uuid "09d4e3e3-4219-4685-a149-000679626743")
 	)
 	(no_connect
-		(at 36.83 91.44)
-		(uuid "0d58cdc3-6535-46f8-b373-ed062875365f")
-	)
-	(no_connect
-		(at 72.39 66.04)
+		(at 78.74 66.04)
 		(uuid "20a0a211-8dee-41ed-8785-88fd16c04427")
 	)
 	(no_connect
-		(at 36.83 63.5)
-		(uuid "284000e4-1a76-4dc3-9d9c-e5f82275d96d")
-	)
-	(no_connect
-		(at 36.83 93.98)
-		(uuid "45ff5309-d6cf-45f6-8efb-eda7152d1c1d")
-	)
-	(no_connect
-		(at 72.39 43.18)
-		(uuid "49e0d565-766f-4d5c-a1f1-c5782e6b3c6e")
-	)
-	(no_connect
-		(at 36.83 48.26)
+		(at 43.18 48.26)
 		(uuid "54a2fb3c-4b79-4a99-a75a-dfb953ae3437")
 	)
 	(no_connect
-		(at 72.39 35.56)
+		(at 78.74 35.56)
 		(uuid "5a0fbb95-c9ae-4a0c-9546-ed8e719a4e44")
 	)
 	(no_connect
-		(at 72.39 45.72)
-		(uuid "65d118ba-928a-4b16-8ff4-1bb31765c2e6")
-	)
-	(no_connect
-		(at 36.83 78.74)
-		(uuid "72607658-b817-4668-9fac-1624c1f72f70")
-	)
-	(no_connect
-		(at 72.39 33.02)
+		(at 78.74 33.02)
 		(uuid "78fe0124-8a55-4791-b34d-d97d9a5a930a")
 	)
 	(no_connect
-		(at 36.83 86.36)
+		(at 43.18 86.36)
 		(uuid "9497c2d4-bfb4-4a95-9a07-07872f90eebd")
 	)
 	(no_connect
-		(at 36.83 68.58)
-		(uuid "94dca2f8-d6f9-4b50-96eb-626bdf00f888")
+		(at 43.18 78.74)
+		(uuid "cb7845c2-e1e6-4a9a-ab1f-167e18f1594b")
 	)
 	(no_connect
-		(at 36.83 88.9)
-		(uuid "be373787-ed1f-454d-a28e-f8a505e53b30")
+		(at 43.18 55.88)
+		(uuid "d826ae98-8ee6-4aa2-bc73-b561b9a475ee")
 	)
 	(no_connect
-		(at 72.39 40.64)
-		(uuid "d34cd39e-bffc-4c8f-87a4-f03c98700626")
-	)
-	(no_connect
-		(at 36.83 66.04)
-		(uuid "d797c7f2-d0d7-4568-a577-56863ab84bca")
-	)
-	(no_connect
-		(at 36.83 50.8)
+		(at 43.18 50.8)
 		(uuid "f329ea54-eef9-4f96-aa05-1ee220a43e17")
 	)
-	(no_connect
-		(at 36.83 76.2)
-		(uuid "f99542d7-1d55-4407-a63d-f4ab6dea7449")
-	)
-	(no_connect
-		(at 72.39 38.1)
-		(uuid "f9f7fa0c-8c72-4267-8351-aeca64a22aa4")
-	)
 	(wire
 		(pts
-			(xy 25.4 58.42) (xy 36.83 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00a6e599-20f3-4f0d-8ea3-a6b4c6864417")
-	)
-	(wire
-		(pts
-			(xy 195.58 12.7) (xy 195.58 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "044bc85b-62b8-4962-a9ca-3e678df51628")
-	)
-	(wire
-		(pts
-			(xy 161.29 90.17) (xy 160.02 90.17)
+			(xy 161.29 88.9) (xy 160.02 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3008,7 +2993,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 101.6) (xy 57.15 104.14)
+			(xy 63.5 101.6) (xy 63.5 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3028,24 +3013,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 17.78) (xy 49.53 19.05)
+			(xy 55.88 17.78) (xy 55.88 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "06074ab2-f6f7-442c-b470-bd4dd6b52629")
-	)
-	(wire
-		(pts
-			(xy 125.73 12.7) (xy 195.58 12.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "06a793a3-6d9a-4244-9ed6-87a013851826")
 	)
 	(wire
 		(pts
@@ -3059,7 +3033,7 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 33.02) (xy 16.51 34.29)
+			(xy 22.86 33.02) (xy 22.86 34.29)
 		)
 		(stroke
 			(width 0)
@@ -3069,18 +3043,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 102.87) (xy 195.58 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "108fa7f0-4209-4b13-8331-5db2149292e2")
-	)
-	(wire
-		(pts
-			(xy 72.39 27.94) (xy 88.9 27.94)
+			(xy 78.74 27.94) (xy 85.09 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3090,7 +3053,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 55.88) (xy 83.82 55.88)
+			(xy 78.74 55.88) (xy 87.63 55.88)
 		)
 		(stroke
 			(width 0)
@@ -3100,18 +3063,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 67.31) (xy 138.43 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "11fa4d6d-f422-4cbc-89ac-3322b377d35a")
-	)
-	(wire
-		(pts
-			(xy 152.4 31.75) (xy 152.4 34.29)
+			(xy 152.4 30.48) (xy 152.4 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3121,7 +3073,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 53.34) (xy 87.63 53.34)
+			(xy 78.74 53.34) (xy 87.5175 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3131,18 +3083,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 69.85) (xy 195.58 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "17ea5808-1574-475b-a7fa-b1c7c04f1a04")
-	)
-	(wire
-		(pts
-			(xy 161.29 91.44) (xy 161.29 90.17)
+			(xy 161.29 90.17) (xy 161.29 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3152,7 +3093,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 22.86) (xy 167.64 21.59)
+			(xy 167.64 21.59) (xy 167.64 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3162,7 +3103,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 86.36) (xy 179.07 87.63)
+			(xy 179.07 85.09) (xy 179.07 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3172,7 +3113,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 19.05) (xy 54.61 19.05)
+			(xy 58.42 19.05) (xy 60.96 19.05)
 		)
 		(stroke
 			(width 0)
@@ -3192,7 +3133,17 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 33.02) (xy 16.51 33.02)
+			(xy 35.56 68.58) (xy 43.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2108a413-8294-4eb0-88e7-45b89e7c0423")
+	)
+	(wire
+		(pts
+			(xy 24.13 33.02) (xy 22.86 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3202,7 +3153,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 21.59) (xy 152.4 21.59)
+			(xy 149.86 20.32) (xy 152.4 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3212,7 +3163,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 83.82) (xy 36.83 83.82)
+			(xy 39.37 83.82) (xy 43.18 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3222,14 +3173,24 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 12.7) (xy 105.41 104.14)
+			(xy 111.76 12.7) (xy 111.76 104.14)
 		)
 		(stroke
-			(width 0)
+			(width 0.25)
 			(type default)
 			(color 40 40 40 1)
 		)
 		(uuid "314c11dc-cb1b-4d55-b99f-1b5e046f3316")
+	)
+	(wire
+		(pts
+			(xy 36.83 58.42) (xy 43.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31b66b51-b5fd-4125-9154-dc781ed5f21d")
 	)
 	(wire
 		(pts
@@ -3243,7 +3204,17 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 21.59) (xy 177.8 21.59)
+			(xy 35.56 63.5) (xy 43.18 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38344786-2d75-4c65-b4e6-099f9fb2dc2c")
+	)
+	(wire
+		(pts
+			(xy 175.26 20.32) (xy 177.8 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3253,7 +3224,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 80.01) (xy 160.02 80.01)
+			(xy 161.29 78.74) (xy 160.02 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3263,7 +3234,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 82.55) (xy 171.45 82.55)
+			(xy 160.02 81.28) (xy 171.45 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3273,7 +3244,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 21.59) (xy 161.29 21.59)
+			(xy 152.4 20.32) (xy 161.29 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3293,7 +3264,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 24.13) (xy 139.7 21.59)
+			(xy 139.7 22.86) (xy 139.7 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3303,7 +3274,17 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 30.48) (xy 175.26 31.75)
+			(xy 39.37 88.9) (xy 43.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472b4a90-5bb8-4202-8c4e-7dc512d89ef9")
+	)
+	(wire
+		(pts
+			(xy 175.26 29.21) (xy 175.26 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3333,16 +3314,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 73.66) (xy 36.83 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4c4fa7a2-f657-4db1-95ff-1d0403b42835")
-	)
-	(wire
-		(pts
 			(xy 48.26 113.03) (xy 58.42 113.03)
 		)
 		(stroke
@@ -3350,17 +3321,6 @@
 			(type default)
 		)
 		(uuid "51014229-27ae-4bec-b045-d141c6a6c14a")
-	)
-	(wire
-		(pts
-			(xy 195.58 69.85) (xy 143.51 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "55187bf7-67d1-4d23-bff6-b160945c8926")
 	)
 	(wire
 		(pts
@@ -3374,7 +3334,17 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 88.9) (xy 179.07 87.63)
+			(xy 78.74 43.18) (xy 87.63 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c22fb2-e43f-49c7-b204-e9d1878c3d14")
+	)
+	(wire
+		(pts
+			(xy 179.07 87.63) (xy 179.07 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3404,24 +3374,23 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 19.05) (xy 49.53 20.32)
+			(xy 78.74 40.64) (xy 87.63 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f70d373-554f-4a69-89b2-116711310e57")
+	)
+	(wire
+		(pts
+			(xy 55.88 19.05) (xy 55.88 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "61cff134-1faf-497b-b1a2-77ec9e8b48a8")
-	)
-	(wire
-		(pts
-			(xy 195.58 44.45) (xy 195.58 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "61dd6180-bfea-4f44-9468-70187815d1e5")
 	)
 	(wire
 		(pts
@@ -3435,7 +3404,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 50.8) (xy 83.82 50.8)
+			(xy 78.74 50.8) (xy 87.63 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3445,7 +3414,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 81.28) (xy 36.83 81.28)
+			(xy 39.37 81.28) (xy 43.18 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3455,7 +3424,7 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 20.32) (xy 57.15 19.05)
+			(xy 63.5 20.32) (xy 63.5 19.05)
 		)
 		(stroke
 			(width 0)
@@ -3465,7 +3434,17 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 60.96) (xy 83.82 60.96)
+			(xy 35.56 66.04) (xy 43.18 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715f298c-012d-4e66-b9f0-27de93357320")
+	)
+	(wire
+		(pts
+			(xy 78.74 60.96) (xy 90.17 60.96)
 		)
 		(stroke
 			(width 0)
@@ -3475,7 +3454,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 20.32) (xy 167.64 21.59)
+			(xy 167.64 19.05) (xy 167.64 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3485,7 +3464,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 30.48) (xy 167.64 31.75)
+			(xy 167.64 29.21) (xy 167.64 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3505,13 +3484,23 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 19.05) (xy 54.61 20.32)
+			(xy 60.96 19.05) (xy 60.96 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7d9ef7ff-69d1-453d-879a-90b81dbfbe73")
+	)
+	(wire
+		(pts
+			(xy 78.74 45.72) (xy 87.63 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80b9e042-ba40-4e56-b0e8-afb0a1b5e3fb")
 	)
 	(wire
 		(pts
@@ -3525,7 +3514,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 57.15) (xy 143.51 55.88)
+			(xy 143.51 55.88) (xy 143.51 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3535,7 +3524,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 21.59) (xy 139.7 21.59)
+			(xy 130.81 20.32) (xy 139.7 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3555,7 +3544,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 87.63) (xy 179.07 87.63)
+			(xy 160.02 86.36) (xy 179.07 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3565,7 +3554,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 96.52) (xy 179.07 97.79)
+			(xy 179.07 95.25) (xy 179.07 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3575,7 +3564,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 21.59) (xy 142.24 21.59)
+			(xy 139.7 20.32) (xy 142.24 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3595,7 +3584,17 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 19.05) (xy 52.07 20.32)
+			(xy 36.83 73.66) (xy 43.18 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "902104c9-acb3-45d0-a9e3-a75a2e2294cf")
+	)
+	(wire
+		(pts
+			(xy 58.42 19.05) (xy 58.42 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3615,17 +3614,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 71.12) (xy 36.83 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "950453d9-b594-4923-a76a-8419426521b0")
-	)
-	(wire
-		(pts
-			(xy 72.39 58.42) (xy 83.82 58.42)
+			(xy 78.74 58.42) (xy 87.63 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3635,7 +3624,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 33.02) (xy 36.83 33.02)
+			(xy 34.29 33.02) (xy 43.18 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3645,7 +3634,17 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 19.05) (xy 57.15 19.05)
+			(xy 36.83 76.2) (xy 43.18 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "961ae35e-f085-4309-824c-8ddfd66280af")
+	)
+	(wire
+		(pts
+			(xy 60.96 19.05) (xy 63.5 19.05)
 		)
 		(stroke
 			(width 0)
@@ -3655,7 +3654,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 17.78) (xy 59.69 20.32)
+			(xy 66.04 17.78) (xy 66.04 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3665,7 +3664,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 21.59) (xy 185.42 21.59)
+			(xy 182.88 20.32) (xy 185.42 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3675,7 +3674,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 74.93) (xy 179.07 76.2)
+			(xy 179.07 73.66) (xy 179.07 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3685,18 +3684,17 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 41.91) (xy 125.73 41.91)
+			(xy 39.37 91.44) (xy 43.18 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
-			(color 40 40 40 1)
 		)
-		(uuid "9d6c0509-490f-4154-98ab-fa6b95b73e33")
+		(uuid "9b422cb5-2b32-479c-9547-c3733f54fa49")
 	)
 	(wire
 		(pts
-			(xy 175.26 21.59) (xy 167.64 21.59)
+			(xy 175.26 20.32) (xy 167.64 20.32)
 		)
 		(stroke
 			(width 0)
@@ -3706,7 +3704,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 101.6) (xy 54.61 104.14)
+			(xy 60.96 101.6) (xy 60.96 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3716,18 +3714,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 69.85) (xy 143.51 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "9f7f9f1f-81f0-4275-96a7-41b1da5fbc41")
-	)
-	(wire
-		(pts
-			(xy 143.51 55.88) (xy 144.78 55.88)
+			(xy 143.51 54.61) (xy 144.78 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3747,17 +3734,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 41.91) (xy 125.73 12.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "a7e4f24a-c0a4-4d55-8141-5b1224f0ea77")
-	)
-	(wire
-		(pts
 			(xy 137.16 163.83) (xy 234.95 163.83)
 		)
 		(stroke
@@ -3769,13 +3745,33 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 19.05) (xy 52.07 19.05)
+			(xy 55.88 19.05) (xy 58.42 19.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "aebe00d1-6561-481f-a657-602e30e44aac")
+	)
+	(wire
+		(pts
+			(xy 36.83 71.12) (xy 43.18 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afc8ebf3-5b44-48a2-9610-367e9594f70b")
+	)
+	(wire
+		(pts
+			(xy 39.37 93.98) (xy 43.18 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2f6e6c5-1049-45e0-b5ad-e636f25f98e4")
 	)
 	(wire
 		(pts
@@ -3789,7 +3785,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 55.88) (xy 160.02 55.88)
+			(xy 157.48 54.61) (xy 160.02 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3809,7 +3805,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 27.94) (xy 36.83 27.94)
+			(xy 31.75 27.94) (xy 43.18 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3819,7 +3815,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 40.64) (xy 36.83 40.64)
+			(xy 31.75 40.64) (xy 43.18 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3829,7 +3825,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 78.74) (xy 161.29 80.01)
+			(xy 161.29 77.47) (xy 161.29 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3839,7 +3835,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 63.5) (xy 83.82 63.5)
+			(xy 78.74 63.5) (xy 90.17 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3859,7 +3855,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 104.14) (xy 55.88 104.14)
+			(xy 60.96 104.14) (xy 62.23 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3889,28 +3885,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 67.31) (xy 138.43 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "ce6a7d37-1ade-4237-8f32-86dd613ec34d")
-	)
-	(wire
-		(pts
-			(xy 25.4 60.96) (xy 36.83 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0c8332b-183d-4ffe-a265-21feefd95b49")
-	)
-	(wire
-		(pts
-			(xy 72.39 48.26) (xy 86.36 48.26)
+			(xy 78.74 48.26) (xy 87.63 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3920,7 +3895,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 30.48) (xy 83.82 30.48)
+			(xy 78.74 30.48) (xy 90.17 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3930,7 +3905,17 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 104.14) (xy 55.88 104.14)
+			(xy 36.83 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e22410a3-63c5-4ced-823a-95d6c3a25d27")
+	)
+	(wire
+		(pts
+			(xy 63.5 104.14) (xy 62.23 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3940,7 +3925,7 @@
 	)
 	(wire
 		(pts
-			(xy 25.4 38.1) (xy 36.83 38.1)
+			(xy 31.75 38.1) (xy 43.18 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3960,18 +3945,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 44.45) (xy 195.58 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-			(color 40 40 40 1)
-		)
-		(uuid "e7caa757-a202-4d14-99f4-739619c7b4af")
-	)
-	(wire
-		(pts
-			(xy 139.7 31.75) (xy 139.7 34.29)
+			(xy 139.7 30.48) (xy 139.7 33.02)
 		)
 		(stroke
 			(width 0)
@@ -3991,7 +3965,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 21.59) (xy 185.42 20.32)
+			(xy 185.42 20.32) (xy 185.42 19.05)
 		)
 		(stroke
 			(width 0)
@@ -4001,7 +3975,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 55.88) (xy 181.61 55.88)
+			(xy 170.18 54.61) (xy 181.61 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4011,23 +3985,13 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 22.86) (xy 175.26 21.59)
+			(xy 175.26 21.59) (xy 175.26 20.32)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f084c3c0-7151-4434-9d42-9afbf86e0a35")
-	)
-	(wire
-		(pts
-			(xy 25.4 55.88) (xy 36.83 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3e5d530-622a-414c-88b8-6b6b794d48c9")
 	)
 	(wire
 		(pts
@@ -4041,13 +4005,23 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 85.09) (xy 171.45 85.09)
+			(xy 160.02 83.82) (xy 171.45 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f82721a2-b0d5-4c92-91f7-e215712546ed")
+	)
+	(wire
+		(pts
+			(xy 78.74 38.1) (xy 87.63 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84e127d-0ce3-423d-af1c-15c73a379783")
 	)
 	(wire
 		(pts
@@ -4061,7 +4035,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 21.59) (xy 152.4 24.13)
+			(xy 152.4 20.32) (xy 152.4 22.86)
 		)
 		(stroke
 			(width 0)
@@ -4080,7 +4054,7 @@
 		(uuid "fe360680-f2b0-4862-b531-b1edcee78a9d")
 	)
 	(label "Xtal_1"
-		(at 132.08 21.59 0)
+		(at 132.08 20.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4089,58 +4063,8 @@
 		)
 		(uuid "0a629a26-d84a-44d6-b47a-10026ad934bc")
 	)
-	(label "Motor_M1"
-		(at 26.7825 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "15a63916-fdd0-4021-b9f4-8daddf523995")
-	)
-	(label "USART_Rx"
-		(at 26.67 83.82 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1921ebdb-984f-4297-bc92-08d8914e6f8e")
-	)
-	(label "Encoder_SCL"
-		(at 24.0175 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1b12e633-b988-4505-b472-c18f69b77b2a")
-	)
-	(label "Current_Sense"
-		(at 74.8175 27.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "2389d332-882c-4101-9fa5-737517fafcbe")
-	)
-	(label "Motor_Step"
-		(at 74.93 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "25f19ca4-e898-48de-a91c-7f3df8377b05")
-	)
 	(label "SWCLK"
-		(at 162.6725 85.09 0)
+		(at 162.6725 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4149,38 +4073,8 @@
 		)
 		(uuid "32628f25-e855-4d6b-910d-6250aa10df4d")
 	)
-	(label "Motor_En"
-		(at 74.8175 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "52d15e2f-1207-4785-834e-3728521a872f")
-	)
-	(label "CAN_Rx"
-		(at 74.8175 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5eccc4a7-184a-498b-91a6-058fa2293fab")
-	)
-	(label "Encoder_SDA"
-		(at 24.13 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7933cc30-b7c4-4b23-b733-fed6435f0079")
-	)
 	(label "SWCLK"
-		(at 74.93 63.5 0)
+		(at 81.28 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4189,18 +4083,8 @@
 		)
 		(uuid "831fa4ca-92db-47e3-ac6b-f63ecf2aceda")
 	)
-	(label "CAN_Tx"
-		(at 74.93 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8993a755-123d-4d57-82dd-85a290527239")
-	)
 	(label "LED"
-		(at 74.93 30.48 0)
+		(at 81.28 30.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4209,18 +4093,8 @@
 		)
 		(uuid "8b2e8eed-289e-4b0e-b073-c6781ae37245")
 	)
-	(label "Motor_M0"
-		(at 26.67 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "910426c1-abdd-47f4-b33e-ae2e6529a4b0")
-	)
 	(label "Xtal_2"
-		(at 26.7825 40.64 0)
+		(at 33.1325 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4229,18 +4103,8 @@
 		)
 		(uuid "9224dff8-008c-43d2-be93-71f81beffc48")
 	)
-	(label "Motor_Home"
-		(at 74.93 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c0ba9dad-f8be-4010-9dca-7c333c4bb7e2")
-	)
 	(label "Xtal_1"
-		(at 26.67 38.1 0)
+		(at 33.02 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4249,18 +4113,8 @@
 		)
 		(uuid "c127bf00-6fc7-40ef-93a1-47fb6afab1bf")
 	)
-	(label "Motor_M2"
-		(at 26.67 60.96 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c55216b3-79b5-4869-aaba-1f8e8b08245a")
-	)
 	(label "SWDIO"
-		(at 74.8175 60.96 0)
+		(at 81.1675 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4270,7 +4124,7 @@
 		(uuid "d7f4132d-7634-4251-815c-953550f7d15f")
 	)
 	(label "Xtal_2"
-		(at 153.67 21.59 0)
+		(at 153.67 20.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4280,7 +4134,7 @@
 		(uuid "da832750-5713-48d6-a0fe-9b8950281266")
 	)
 	(label "SWDIO"
-		(at 162.56 82.55 0)
+		(at 162.56 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4289,29 +4143,8 @@
 		)
 		(uuid "e58f0e1f-eccb-4527-8a1e-48cb93203b84")
 	)
-	(label "USART_Tx"
-		(at 26.7825 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e72f8456-e1e1-4a43-a051-988b92a95fe0")
-	)
-	(label "Change to AS5047"
-		(at 19.05 78.74 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 0 0 1)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec706d96-1932-4baa-b484-68be0e9364bf")
-	)
 	(label "Reset"
-		(at 162.56 87.63 0)
+		(at 162.56 86.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4321,7 +4154,7 @@
 		(uuid "ef3ba2b0-7773-4310-8547-3c98e8da6167")
 	)
 	(label "Reset"
-		(at 26.7825 27.94 0)
+		(at 33.1325 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4331,7 +4164,7 @@
 		(uuid "f337a4b4-cf88-48e4-9919-8424df4c29c3")
 	)
 	(label "LED"
-		(at 173.99 55.88 0)
+		(at 173.99 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4340,105 +4173,9 @@
 		)
 		(uuid "f4dac13c-6800-4074-86d7-48920f7fee34")
 	)
-	(global_label "CAN_Rx"
-		(shape input)
-		(at 83.82 55.88 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "00754b77-ae53-41c8-b15b-8f005068d2de")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.76 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Current_Sense"
-		(shape input)
-		(at 88.9 27.94 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "222fa9f4-fe26-4485-9ccf-293c2f9448a0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 105.3713 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Motor_Step"
-		(shape input)
-		(at 86.36 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3bedb8ec-e8d2-4741-afc7-122960e82290")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 99.7469 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "Motor_Home"
-		(shape input)
-		(at 87.63 53.34 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "45172496-b3da-42b1-9d4a-d84c9a408a43")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 102.1055 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "LED"
 		(shape input)
-		(at 83.82 30.48 0)
+		(at 90.17 30.48 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4448,7 +4185,7 @@
 		)
 		(uuid "4f171be3-7ae9-4105-931e-2772d32ddb49")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.2523 30.48 0)
+			(at 96.6023 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4460,177 +4197,262 @@
 			)
 		)
 	)
-	(global_label "Motor_M0"
+	(hierarchical_label "Encoder_CS"
 		(shape input)
-		(at 25.4 55.88 180)
-		(fields_autoplaced yes)
+		(at 36.83 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "50219c94-f893-4d00-8e71-52fb529dc723")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.525 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "0aef4f6f-cc80-4108-ab41-e2b2cbf6f510")
 	)
-	(global_label "USART_Tx"
+	(hierarchical_label "USART_Tx"
 		(shape input)
-		(at 25.4 81.28 180)
-		(fields_autoplaced yes)
+		(at 39.37 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "5ccf2b9d-5d6c-470a-b575-24736a3509fb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.5853 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "11b07c43-6b83-4f6e-bd36-a7cc6dd3508d")
 	)
-	(global_label "USART_Rx"
+	(hierarchical_label "Motor_Home"
 		(shape input)
-		(at 25.4 83.82 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "899ccc53-7476-44e9-9a49-48c1cc7997c1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.2829 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "CAN_Tx"
-		(shape input)
-		(at 83.82 58.42 0)
-		(fields_autoplaced yes)
+		(at 87.5175 53.34 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "8e439e7b-79f7-43e7-be83-2694280e421c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.4576 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
+		(uuid "283da290-fb10-41b9-b209-0fb06f6a0ea7")
 	)
-	(global_label "Motor_M2"
+	(hierarchical_label "Encoder_B"
 		(shape input)
-		(at 25.4 60.96 180)
-		(fields_autoplaced yes)
+		(at 36.83 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "a69cc43f-fb34-4584-ba21-15d616d486cd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.525 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "312e19a5-0cbb-4343-addc-9548b156c2e5")
 	)
-	(global_label "Motor_M1"
+	(hierarchical_label "Encoder_MOSI"
 		(shape input)
-		(at 25.4 58.42 180)
-		(fields_autoplaced yes)
+		(at 35.56 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "dfad3461-1787-49a5-b01d-95a88fe603c5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 13.525 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
+		(uuid "314e2b04-ab8c-4975-9f25-eb894cfc873f")
 	)
-	(global_label "Motor_En"
+	(hierarchical_label "Motor_M1"
 		(shape input)
-		(at 83.82 50.8 0)
-		(fields_autoplaced yes)
+		(at 39.37 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "43fa9192-8fec-4d14-b4d1-2de7ea3401a3")
+	)
+	(hierarchical_label "Motor_Step"
+		(shape input)
+		(at 87.63 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "f6334415-c966-4798-8bc7-422b38815f47")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.3321 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(uuid "4ada50dc-2db3-4b67-ad06-fe7fc4a78f60")
+	)
+	(hierarchical_label "Motor_En"
+		(shape input)
+		(at 87.63 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
+		(uuid "4b315ae7-a3f2-48c0-9502-fba85032fe6c")
+	)
+	(hierarchical_label "Motor_Reset"
+		(shape input)
+		(at 87.63 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5a03d46a-6606-485b-b23c-5a5838988a0b")
+	)
+	(hierarchical_label "Encoder_V"
+		(shape input)
+		(at 36.83 76.2 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "63ee6d1a-0145-435f-b4c6-b0c9eef82ddc")
+	)
+	(hierarchical_label "Motor_Sleep"
+		(shape input)
+		(at 87.63 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e178269-706a-4d28-9d34-cd896af13238")
+	)
+	(hierarchical_label "Encoder_U"
+		(shape input)
+		(at 36.83 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "70af01cd-71be-4b60-a466-4faf0fa152f6")
+	)
+	(hierarchical_label "USART_Rx"
+		(shape input)
+		(at 39.37 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7b801b56-e2ae-4194-ba3b-1e76bf4a36bb")
+	)
+	(hierarchical_label "Encoder_A"
+		(shape input)
+		(at 36.83 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "80b47f15-b368-4c94-84d1-29e63da5434e")
+	)
+	(hierarchical_label "Motor_M0"
+		(shape input)
+		(at 39.37 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "82538ba3-00b8-4156-ac9e-8cbe02321506")
+	)
+	(hierarchical_label "Encoder_SCK"
+		(shape input)
+		(at 35.56 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "82a62a9c-1f20-48b9-a2eb-67f89a30c4d9")
+	)
+	(hierarchical_label "CAN_Rx"
+		(shape input)
+		(at 87.63 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b6cc4646-9d46-4f88-9f46-378b2cd4168c")
+	)
+	(hierarchical_label "Motor_Direction"
+		(shape input)
+		(at 87.63 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c54203b9-0c2a-435f-8eee-f8f4d855b479")
+	)
+	(hierarchical_label "Motor_M2"
+		(shape input)
+		(at 39.37 93.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d1a66ee4-5d4b-4c92-866e-fee0911a4a14")
+	)
+	(hierarchical_label "Encoder_MISO"
+		(shape input)
+		(at 35.56 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dabaa69c-78e5-4a87-bdc2-f552a13eb887")
+	)
+	(hierarchical_label "CAN_Tx"
+		(shape input)
+		(at 87.63 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "dcc0e1ca-3afb-4307-be71-e3c6a0a510e7")
+	)
+	(hierarchical_label "Current_Sense"
+		(shape input)
+		(at 85.09 27.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f96beae2-7a04-411c-b0b5-50d47b3ac642")
+	)
+	(hierarchical_label "Motor_Fault"
+		(shape input)
+		(at 87.63 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fc8a9312-5547-484d-8de8-e228a2dd0db4")
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 180.34 21.59 90)
+		(at 180.34 20.32 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4640,7 +4462,7 @@
 		(dnp no)
 		(uuid "1e371faf-6ffd-42e0-a813-561a7a88d108")
 		(property "Reference" "FB1"
-			(at 180.34 18.542 90)
+			(at 180.34 17.272 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4650,7 +4472,7 @@
 			)
 		)
 		(property "Value" "FerriteBead_Small"
-			(at 180.3019 17.78 90)
+			(at 180.3019 16.51 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4661,7 +4483,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 180.34 23.368 90)
+			(at 180.34 22.098 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4672,7 +4494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 21.59 0)
+			(at 180.34 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4683,7 +4505,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 180.34 21.59 0)
+			(at 180.34 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4700,8 +4522,8 @@
 			(uuid "1332a956-1e62-4bec-abb5-2e616d8f45ac")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "FB1")
 					(unit 1)
 				)
@@ -4710,7 +4532,7 @@
 	)
 	(symbol
 		(lib_id "Altium:Header 5")
-		(at 154.94 92.71 180)
+		(at 154.94 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4721,7 +4543,7 @@
 		(fields_autoplaced yes)
 		(uuid "33f7f049-89eb-4033-bd48-7ae9a2543939")
 		(property "Reference" "P2"
-			(at 151.13 74.93 0)
+			(at 151.13 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4731,7 +4553,7 @@
 			)
 		)
 		(property "Value" "Header 5"
-			(at 151.13 74.93 0)
+			(at 151.13 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4742,7 +4564,7 @@
 			)
 		)
 		(property "Footprint" "Altium:HDR1X5"
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4753,7 +4575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4586,7 @@
 			)
 		)
 		(property "Description" "Header, 5-Pin"
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4775,7 +4597,7 @@
 			)
 		)
 		(property "LatestRevisionDate" "17-Jul-2002"
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4787,7 +4609,7 @@
 			)
 		)
 		(property "LatestRevisionNote" "Re-released for DXP Platform."
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4799,7 +4621,7 @@
 			)
 		)
 		(property "Publisher" "Altium Limited"
-			(at 154.94 92.71 0)
+			(at 154.94 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4826,8 +4648,8 @@
 			(uuid "39287e72-4572-44cb-8659-c63212c897a0")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "P2")
 					(unit 1)
 				)
@@ -4836,7 +4658,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 49.53 17.78 0)
+		(at 55.88 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4846,7 +4668,7 @@
 		(dnp no)
 		(uuid "3fcdb6a2-94d5-4cdc-ae81-a664f297c807")
 		(property "Reference" "#PWR020"
-			(at 49.53 21.59 0)
+			(at 55.88 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,7 +4679,7 @@
 			)
 		)
 		(property "Value" "+3v3"
-			(at 49.53 14.224 0)
+			(at 55.88 14.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4867,7 +4689,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 49.53 17.78 0)
+			(at 55.88 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4878,7 +4700,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 49.53 17.78 0)
+			(at 55.88 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4889,7 +4711,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 49.53 17.78 0)
+			(at 55.88 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4903,8 +4725,8 @@
 			(uuid "966d9770-9071-4a6c-9a00-173a45776a49")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR020")
 					(unit 1)
 				)
@@ -4913,7 +4735,7 @@
 	)
 	(symbol
 		(lib_id "RelayControl_STM32F103_UART_max485:XTAL")
-		(at 138.43 21.59 0)
+		(at 138.43 20.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4923,7 +4745,7 @@
 		(dnp no)
 		(uuid "4a0e3bd8-c231-4361-b51c-73127ea88ee2")
 		(property "Reference" "Y2"
-			(at 146.05 15.748 0)
+			(at 146.05 14.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4933,7 +4755,7 @@
 			)
 		)
 		(property "Value" "8MHz"
-			(at 146.05 18.288 0)
+			(at 146.05 17.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4943,7 +4765,7 @@
 			)
 		)
 		(property "Footprint" "Altium:XTAL 16MHZ"
-			(at 138.43 21.59 0)
+			(at 138.43 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4954,7 +4776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 21.59 0)
+			(at 138.43 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4965,7 +4787,7 @@
 			)
 		)
 		(property "Description" "XTAL Crystal"
-			(at 138.43 21.59 0)
+			(at 138.43 20.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4976,7 +4798,7 @@
 			)
 		)
 		(property "Company" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4988,7 +4810,7 @@
 			)
 		)
 		(property "Design Date" "2017-1-3"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +4822,7 @@
 			)
 		)
 		(property "Category" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5012,7 +4834,7 @@
 			)
 		)
 		(property "ComponentLink1Description" "Datasheet"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5024,7 +4846,7 @@
 			)
 		)
 		(property "ComponentLink1URL" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5036,7 +4858,7 @@
 			)
 		)
 		(property "ComponentLink2Description" "Reference"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5048,7 +4870,7 @@
 			)
 		)
 		(property "ComponentLink2URL" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5060,7 +4882,7 @@
 			)
 		)
 		(property "Designer" "ABBAS BASEREH"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5072,7 +4894,7 @@
 			)
 		)
 		(property "PackageDescription" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5084,7 +4906,7 @@
 			)
 		)
 		(property "Publisher" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5096,7 +4918,7 @@
 			)
 		)
 		(property "Mounting Technology" "Surface Moun~{t}Through-Hole"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +4930,7 @@
 			)
 		)
 		(property "ALTIUM_VALUE" "12 MHz"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5120,7 +4942,7 @@
 			)
 		)
 		(property "HelpURL" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5132,7 +4954,7 @@
 			)
 		)
 		(property "Pin Count" ""
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5144,7 +4966,7 @@
 			)
 		)
 		(property "Status" "Unreleased"
-			(at 141.732 19.558 0)
+			(at 141.732 18.288 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5162,8 +4984,8 @@
 			(uuid "28c56936-7796-4918-9ff8-617545d64daa")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "Y2")
 					(unit 1)
 				)
@@ -5172,7 +4994,7 @@
 	)
 	(symbol
 		(lib_id "Altium:CAP SMD 0805")
-		(at 179.07 92.71 180)
+		(at 179.07 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5182,7 +5004,7 @@
 		(dnp no)
 		(uuid "4d7eac91-c6d3-4a90-9ca6-2636667a0a9f")
 		(property "Reference" "C19"
-			(at 184.658 90.932 0)
+			(at 184.658 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5193,7 +5015,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 186.182 94.996 0)
+			(at 186.182 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5204,7 +5026,7 @@
 			)
 		)
 		(property "Footprint" "Altium:CAPC3413X12N"
-			(at 179.07 92.71 0)
+			(at 179.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +5037,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 92.71 0)
+			(at 179.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5226,7 +5048,7 @@
 			)
 		)
 		(property "Description" "CAP 0805"
-			(at 179.07 92.71 0)
+			(at 179.07 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5237,7 +5059,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 184.658 83.312 0)
+			(at 184.658 82.042 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5249,7 +5071,7 @@
 			)
 		)
 		(property "Desc." "CAP SMD 0805"
-			(at 184.658 83.312 0)
+			(at 184.658 82.042 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5261,7 +5083,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 182.118 87.884 0)
+			(at 182.118 86.614 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,8 +5101,8 @@
 			(uuid "458a365c-1890-4fc2-8b35-234bead3eac6")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C19")
 					(unit 1)
 				)
@@ -5396,8 +5218,8 @@
 			(uuid "e36122d1-9fc4-44d5-855d-aaf736b27d78")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C11")
 					(unit 1)
 				)
@@ -5513,8 +5335,8 @@
 			(uuid "8fb4de23-c9ed-4aec-bf90-4b2c595dcd72")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C12")
 					(unit 1)
 				)
@@ -5523,7 +5345,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 59.69 17.78 0)
+		(at 66.04 17.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5533,7 +5355,7 @@
 		(dnp no)
 		(uuid "51b1460a-169a-4f3b-a5f2-ef2f87c6c090")
 		(property "Reference" "#PWR033"
-			(at 59.69 21.59 0)
+			(at 66.04 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5544,7 +5366,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 59.69 14.224 0)
+			(at 66.04 14.224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5554,7 +5376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 59.69 17.78 0)
+			(at 66.04 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5565,7 +5387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 59.69 17.78 0)
+			(at 66.04 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5576,7 +5398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 59.69 17.78 0)
+			(at 66.04 17.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5590,8 +5412,8 @@
 			(uuid "b9118c16-373d-4129-ac3a-57efd4778617")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR033")
 					(unit 1)
 				)
@@ -5707,8 +5529,8 @@
 			(uuid "6bd71012-09a3-4645-932f-b6a4e035ccb8")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C14")
 					(unit 1)
 				)
@@ -5717,7 +5539,7 @@
 	)
 	(symbol
 		(lib_id "Altium:LED SMD PACKAGE")
-		(at 149.86 53.34 0)
+		(at 149.86 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5727,7 +5549,7 @@
 		(dnp no)
 		(uuid "65b72099-9d7b-47a5-94c8-9382c3a7d206")
 		(property "Reference" "D1"
-			(at 151.13 49.022 0)
+			(at 151.13 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5737,7 +5559,7 @@
 			)
 		)
 		(property "Value" "LED SMD PACKAGE"
-			(at 157.48 55.88 0)
+			(at 157.48 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5749,7 +5571,7 @@
 			)
 		)
 		(property "Footprint" "Altium:LED_SMD_1206"
-			(at 149.86 53.34 0)
+			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5760,7 +5582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 149.86 53.34 0)
+			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5771,7 +5593,7 @@
 			)
 		)
 		(property "Description" "SMD Mono-color Chip LED Waterclear"
-			(at 149.86 53.34 0)
+			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5782,7 +5604,7 @@
 			)
 		)
 		(property "Published Date" "Jan 2017"
-			(at 149.86 53.34 0)
+			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5794,7 +5616,7 @@
 			)
 		)
 		(property "Publisher" "Ali Hafizi"
-			(at 149.86 53.34 0)
+			(at 149.86 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5806,7 +5628,7 @@
 			)
 		)
 		(property "Part Number" "150080BS75000"
-			(at 149.606 71.628 0)
+			(at 149.606 70.358 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5818,7 +5640,7 @@
 			)
 		)
 		(property "Peak Wavelength" "465 nm"
-			(at 144.272 61.214 0)
+			(at 144.272 59.944 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5830,7 +5652,7 @@
 			)
 		)
 		(property "Forward Voltage" "3.2 V"
-			(at 149.86 55.88 0)
+			(at 149.86 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5848,8 +5670,8 @@
 			(uuid "e1362441-e188-40fe-9adc-2a8050567007")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "D1")
 					(unit 1)
 				)
@@ -5858,7 +5680,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 179.07 74.93 0)
+		(at 179.07 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5868,7 +5690,7 @@
 		(dnp no)
 		(uuid "663cd634-4650-4a46-ad55-c81e45ea5c46")
 		(property "Reference" "#PWR035"
-			(at 179.07 78.74 0)
+			(at 179.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,7 +5701,7 @@
 			)
 		)
 		(property "Value" "+3v3"
-			(at 179.07 71.374 0)
+			(at 179.07 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5889,7 +5711,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 74.93 0)
+			(at 179.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5900,7 +5722,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 74.93 0)
+			(at 179.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5911,7 +5733,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 179.07 74.93 0)
+			(at 179.07 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5925,8 +5747,8 @@
 			(uuid "633e726a-5f52-4cb0-81fe-2b14881e3e91")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR035")
 					(unit 1)
 				)
@@ -5935,7 +5757,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 185.42 20.32 0)
+		(at 185.42 19.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5945,7 +5767,7 @@
 		(dnp no)
 		(uuid "664d1309-f104-4754-b6f7-fd9c3e2d3c50")
 		(property "Reference" "#PWR022"
-			(at 185.42 24.13 0)
+			(at 185.42 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5956,7 +5778,7 @@
 			)
 		)
 		(property "Value" "+3v3"
-			(at 185.42 16.764 0)
+			(at 185.42 15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5966,7 +5788,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 185.42 20.32 0)
+			(at 185.42 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5977,7 +5799,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 185.42 20.32 0)
+			(at 185.42 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,7 +5810,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 185.42 20.32 0)
+			(at 185.42 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,8 +5824,8 @@
 			(uuid "9e008ee8-0fee-44fb-946a-fc13fcc9266f")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR022")
 					(unit 1)
 				)
@@ -6012,7 +5834,7 @@
 	)
 	(symbol
 		(lib_id "Altium:CAP SMD 0805")
-		(at 139.7 27.94 180)
+		(at 139.7 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6022,7 +5844,7 @@
 		(dnp no)
 		(uuid "71b20f4f-65b6-411f-8075-5b88a05ea6b2")
 		(property "Reference" "C17"
-			(at 145.288 25.908 0)
+			(at 145.288 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6033,7 +5855,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 146.812 30.226 0)
+			(at 146.812 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6044,7 +5866,7 @@
 			)
 		)
 		(property "Footprint" "Altium:CAPC3413X12N"
-			(at 139.7 27.94 0)
+			(at 139.7 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6055,7 +5877,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 27.94 0)
+			(at 139.7 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6066,7 +5888,7 @@
 			)
 		)
 		(property "Description" "CAP 0805"
-			(at 139.7 27.94 0)
+			(at 139.7 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6077,7 +5899,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 145.288 18.542 0)
+			(at 145.288 17.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +5911,7 @@
 			)
 		)
 		(property "Desc." "CAP SMD 0805"
-			(at 145.288 18.542 0)
+			(at 145.288 17.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6101,7 +5923,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 142.748 23.114 0)
+			(at 142.748 21.844 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6119,8 +5941,8 @@
 			(uuid "536f506b-6428-4b01-b5dd-26b5923e88c5")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C17")
 					(unit 1)
 				)
@@ -6129,7 +5951,7 @@
 	)
 	(symbol
 		(lib_id "Altium:RES 0805 0.125W")
-		(at 22.86 33.02 0)
+		(at 29.21 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6139,7 +5961,7 @@
 		(dnp no)
 		(uuid "796ae7c3-3f79-463c-8802-95f598965238")
 		(property "Reference" "R10"
-			(at 22.86 30.988 0)
+			(at 29.21 30.988 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6149,7 +5971,7 @@
 			)
 		)
 		(property "Value" "10K"
-			(at 22.86 35.052 0)
+			(at 29.21 35.052 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6159,7 +5981,7 @@
 			)
 		)
 		(property "Footprint" "Altium:RESC3413X04N"
-			(at 22.86 33.02 0)
+			(at 29.21 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6170,7 +5992,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 22.86 33.02 0)
+			(at 29.21 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6181,7 +6003,7 @@
 			)
 		)
 		(property "Description" "RES 0805"
-			(at 22.86 33.02 0)
+			(at 29.21 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6192,7 +6014,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 17.272 42.418 0)
+			(at 23.622 42.418 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6204,7 +6026,7 @@
 			)
 		)
 		(property "Desc." "RES SMD 0805"
-			(at 17.272 42.418 0)
+			(at 23.622 42.418 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6216,7 +6038,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 19.812 37.846 0)
+			(at 26.162 37.846 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6234,8 +6056,8 @@
 			(uuid "6855dc89-90b5-4c1b-9dd7-998687a699a6")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "R10")
 					(unit 1)
 				)
@@ -6244,7 +6066,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 161.29 91.44 0)
+		(at 161.29 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6254,7 +6076,7 @@
 		(dnp no)
 		(uuid "79f62e54-e2c2-46cb-8d24-ab53b247ef68")
 		(property "Reference" "#PWR028"
-			(at 161.29 97.79 0)
+			(at 161.29 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6265,7 +6087,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 161.29 95.504 0)
+			(at 161.29 94.234 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6275,7 +6097,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 91.44 0)
+			(at 161.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6286,7 +6108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 91.44 0)
+			(at 161.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,7 +6119,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 161.29 91.44 0)
+			(at 161.29 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6311,8 +6133,8 @@
 			(uuid "a9d9cd2c-70a8-4d5a-83f8-1bfcaa34e973")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR028")
 					(unit 1)
 				)
@@ -6321,7 +6143,7 @@
 	)
 	(symbol
 		(lib_id "Altium:RES 0805 0.125W")
-		(at 179.07 81.28 90)
+		(at 179.07 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6331,7 +6153,7 @@
 		(dnp no)
 		(uuid "7ae6994d-3f39-413b-8e52-048f57b92796")
 		(property "Reference" "R12"
-			(at 182.626 80.264 90)
+			(at 182.626 78.994 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6341,7 +6163,7 @@
 			)
 		)
 		(property "Value" "4K7"
-			(at 182.372 82.804 90)
+			(at 182.372 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6351,7 +6173,7 @@
 			)
 		)
 		(property "Footprint" "Altium:RESC3413X04N"
-			(at 179.07 81.28 0)
+			(at 179.07 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6362,7 +6184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 81.28 0)
+			(at 179.07 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6373,7 +6195,7 @@
 			)
 		)
 		(property "Description" "RES 0805"
-			(at 179.07 81.28 0)
+			(at 179.07 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6384,7 +6206,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 188.468 86.868 0)
+			(at 188.468 85.598 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6396,7 +6218,7 @@
 			)
 		)
 		(property "Desc." "RES SMD 0805"
-			(at 188.468 86.868 0)
+			(at 188.468 85.598 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6408,7 +6230,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 183.896 84.328 0)
+			(at 183.896 83.058 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6426,8 +6248,8 @@
 			(uuid "3914ae72-c5c8-404b-8120-0db86cf68caf")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "R12")
 					(unit 1)
 				)
@@ -6543,8 +6365,8 @@
 			(uuid "9920abdb-7197-429a-b861-6fd7414d7ec5")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C13")
 					(unit 1)
 				)
@@ -6553,7 +6375,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 179.07 97.79 0)
+		(at 179.07 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6563,7 +6385,7 @@
 		(dnp no)
 		(uuid "872043ce-bdf9-495a-8704-0ce0fce56a34")
 		(property "Reference" "#PWR036"
-			(at 179.07 104.14 0)
+			(at 179.07 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6574,7 +6396,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.07 101.854 0)
+			(at 179.07 100.584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6584,7 +6406,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 97.79 0)
+			(at 179.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6595,7 +6417,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 97.79 0)
+			(at 179.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +6428,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 179.07 97.79 0)
+			(at 179.07 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6620,8 +6442,8 @@
 			(uuid "15cc6d55-df30-4dab-963b-127262ecb9a7")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR036")
 					(unit 1)
 				)
@@ -6630,7 +6452,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 175.26 31.75 0)
+		(at 175.26 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6640,7 +6462,7 @@
 		(dnp no)
 		(uuid "90090b47-40b9-4ef4-be70-b00218b0cb7c")
 		(property "Reference" "#PWR023"
-			(at 175.26 38.1 0)
+			(at 175.26 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +6473,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 35.814 0)
+			(at 175.26 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6661,7 +6483,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 31.75 0)
+			(at 175.26 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6672,7 +6494,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 31.75 0)
+			(at 175.26 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6683,7 +6505,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 175.26 31.75 0)
+			(at 175.26 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6697,8 +6519,8 @@
 			(uuid "c6c12941-8e67-4d93-a5d4-fcbc467bc2a9")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR023")
 					(unit 1)
 				)
@@ -6774,8 +6596,8 @@
 			(uuid "0a3c8df4-7ff2-43ef-90cb-411e62179247")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR025")
 					(unit 1)
 				)
@@ -6891,8 +6713,8 @@
 			(uuid "600c2352-df60-4c6d-8913-5a6834ce21c1")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C16")
 					(unit 1)
 				)
@@ -6901,7 +6723,7 @@
 	)
 	(symbol
 		(lib_id "MCU_ST_STM32F1:STM32F103C8Tx")
-		(at 54.61 60.96 0)
+		(at 60.96 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6911,7 +6733,7 @@
 		(dnp no)
 		(uuid "a0f9e793-6120-4f65-89bc-e59415aea796")
 		(property "Reference" "U2"
-			(at 66.294 100.33 0)
+			(at 72.644 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6922,7 +6744,7 @@
 			)
 		)
 		(property "Value" "STM32F103C8Tx"
-			(at 71.374 99.06 90)
+			(at 77.724 99.06 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6933,7 +6755,7 @@
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-48_7x7mm_P0.5mm"
-			(at 39.37 99.06 0)
+			(at 45.72 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6945,7 +6767,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f103c8.pdf"
-			(at 54.61 60.96 0)
+			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6956,7 +6778,7 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M3 MCU, 64KB flash, 20KB RAM, 72 MHz, 2.0-3.6V, 37 GPIO, LQFP48"
-			(at 54.61 60.96 0)
+			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7111,8 +6933,8 @@
 			(uuid "e57a1236-7fcc-4ac8-8dc2-78d3d60bdef0")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "U2")
 					(unit 1)
 				)
@@ -7121,7 +6943,7 @@
 	)
 	(symbol
 		(lib_id "Altium:CAP SMD 0805")
-		(at 167.64 26.67 180)
+		(at 167.64 25.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7131,7 +6953,7 @@
 		(dnp no)
 		(uuid "a5a862fe-19bf-479d-b72d-38464600a0fd")
 		(property "Reference" "C8"
-			(at 171.45 24.892 0)
+			(at 171.45 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7142,7 +6964,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 174.752 28.956 0)
+			(at 174.752 27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7153,7 +6975,7 @@
 			)
 		)
 		(property "Footprint" "Altium:CAPC3413X12N"
-			(at 167.64 26.67 0)
+			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7164,7 +6986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 26.67 0)
+			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7175,7 +6997,7 @@
 			)
 		)
 		(property "Description" "CAP 0805"
-			(at 167.64 26.67 0)
+			(at 167.64 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7186,7 +7008,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 173.228 17.272 0)
+			(at 173.228 16.002 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7198,7 +7020,7 @@
 			)
 		)
 		(property "Desc." "CAP SMD 0805"
-			(at 173.228 17.272 0)
+			(at 173.228 16.002 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7210,7 +7032,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 170.688 21.844 0)
+			(at 170.688 20.574 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7228,8 +7050,8 @@
 			(uuid "4ad0e25b-f430-403c-9903-d3865be0108c")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C8")
 					(unit 1)
 				)
@@ -7238,7 +7060,7 @@
 	)
 	(symbol
 		(lib_id "Altium:CAP SMD 0805")
-		(at 175.26 26.67 180)
+		(at 175.26 25.4 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7248,7 +7070,7 @@
 		(dnp no)
 		(uuid "a9214254-1d1e-49eb-94c7-1d8719722efc")
 		(property "Reference" "C9"
-			(at 179.07 24.892 0)
+			(at 179.07 23.622 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7259,7 +7081,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 180.594 28.956 0)
+			(at 180.594 27.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7270,7 +7092,7 @@
 			)
 		)
 		(property "Footprint" "Altium:CAPC3413X12N"
-			(at 175.26 26.67 0)
+			(at 175.26 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7281,7 +7103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 26.67 0)
+			(at 175.26 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7292,7 +7114,7 @@
 			)
 		)
 		(property "Description" "CAP 0805"
-			(at 175.26 26.67 0)
+			(at 175.26 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7303,7 +7125,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 180.848 17.272 0)
+			(at 180.848 16.002 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,7 +7137,7 @@
 			)
 		)
 		(property "Desc." "CAP SMD 0805"
-			(at 180.848 17.272 0)
+			(at 180.848 16.002 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7327,7 +7149,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 178.308 21.844 0)
+			(at 178.308 20.574 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7345,8 +7167,8 @@
 			(uuid "4314e841-21f3-4445-b745-e6fc5ece7985")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C9")
 					(unit 1)
 				)
@@ -7355,7 +7177,7 @@
 	)
 	(symbol
 		(lib_id "Altium:CAP SMD 0805")
-		(at 152.4 27.94 180)
+		(at 152.4 26.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7365,7 +7187,7 @@
 		(dnp no)
 		(uuid "ad8b154a-a395-42f5-9877-95e25d613e4e")
 		(property "Reference" "C18"
-			(at 157.988 25.908 0)
+			(at 157.988 24.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7376,7 +7198,7 @@
 			)
 		)
 		(property "Value" "18pF"
-			(at 159.512 30.226 0)
+			(at 159.512 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7387,7 +7209,7 @@
 			)
 		)
 		(property "Footprint" "Altium:CAPC3413X12N"
-			(at 152.4 27.94 0)
+			(at 152.4 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7398,7 +7220,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 27.94 0)
+			(at 152.4 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7409,7 +7231,7 @@
 			)
 		)
 		(property "Description" "CAP 0805"
-			(at 152.4 27.94 0)
+			(at 152.4 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7420,7 +7242,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 157.988 18.542 0)
+			(at 157.988 17.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7432,7 +7254,7 @@
 			)
 		)
 		(property "Desc." "CAP SMD 0805"
-			(at 157.988 18.542 0)
+			(at 157.988 17.272 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7444,7 +7266,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 155.448 23.114 0)
+			(at 155.448 21.844 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7462,8 +7284,8 @@
 			(uuid "9e60c09a-b167-4a1e-ad74-d89f2c07a404")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C18")
 					(unit 1)
 				)
@@ -7472,7 +7294,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 143.51 57.15 0)
+		(at 143.51 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7482,7 +7304,7 @@
 		(dnp no)
 		(uuid "b47d7d49-b616-4eb4-a922-0a53c1aa0aa4")
 		(property "Reference" "#PWR030"
-			(at 143.51 63.5 0)
+			(at 143.51 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7493,7 +7315,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 143.51 61.214 0)
+			(at 143.51 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7503,7 +7325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 143.51 57.15 0)
+			(at 143.51 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7514,7 +7336,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 57.15 0)
+			(at 143.51 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7525,7 +7347,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 143.51 57.15 0)
+			(at 143.51 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7539,8 +7361,8 @@
 			(uuid "478860ab-7eb2-46c6-907c-173aff283515")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR030")
 					(unit 1)
 				)
@@ -7549,7 +7371,7 @@
 	)
 	(symbol
 		(lib_id "Altium:RES 0805 0.125W")
-		(at 165.1 55.88 0)
+		(at 165.1 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7559,7 +7381,7 @@
 		(dnp no)
 		(uuid "c2986243-d34d-410e-956e-526d8fa717b8")
 		(property "Reference" "R11"
-			(at 165.1 53.848 0)
+			(at 165.1 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7569,7 +7391,7 @@
 			)
 		)
 		(property "Value" "560R"
-			(at 165.1 57.912 0)
+			(at 165.1 56.642 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7579,7 +7401,7 @@
 			)
 		)
 		(property "Footprint" "Altium:RESC3413X04N"
-			(at 165.1 55.88 0)
+			(at 165.1 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7590,7 +7412,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.1 55.88 0)
+			(at 165.1 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7601,7 +7423,7 @@
 			)
 		)
 		(property "Description" "RES 0805"
-			(at 165.1 55.88 0)
+			(at 165.1 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7612,7 +7434,7 @@
 			)
 		)
 		(property "Designer" "Abbas Basereh"
-			(at 159.512 65.278 0)
+			(at 159.512 64.008 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7624,7 +7446,7 @@
 			)
 		)
 		(property "Desc." "RES SMD 0805"
-			(at 159.512 65.278 0)
+			(at 159.512 64.008 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7636,7 +7458,7 @@
 			)
 		)
 		(property "Data" "16-12-2016"
-			(at 162.052 60.706 0)
+			(at 162.052 59.436 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,8 +7476,8 @@
 			(uuid "0a69d7f5-7945-4ac3-a6f5-33fec81a1bd9")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "R11")
 					(unit 1)
 				)
@@ -7664,7 +7486,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 167.64 20.32 0)
+		(at 167.64 19.05 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7674,7 +7496,7 @@
 		(dnp no)
 		(uuid "c5968136-e354-47dd-825f-5a9595ec0111")
 		(property "Reference" "#PWR034"
-			(at 167.64 24.13 0)
+			(at 167.64 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7685,7 +7507,7 @@
 			)
 		)
 		(property "Value" "VDDA"
-			(at 167.64 16.764 0)
+			(at 167.64 15.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7695,7 +7517,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 20.32 0)
+			(at 167.64 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7706,7 +7528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 20.32 0)
+			(at 167.64 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7717,7 +7539,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 167.64 20.32 0)
+			(at 167.64 19.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7731,8 +7553,8 @@
 			(uuid "7ceb7525-a169-43f3-9bdc-4bb4f889cedb")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR034")
 					(unit 1)
 				)
@@ -7741,7 +7563,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 161.29 78.74 0)
+		(at 161.29 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7751,7 +7573,7 @@
 		(dnp no)
 		(uuid "d011e632-652c-4837-83cb-9b8fc565079c")
 		(property "Reference" "#PWR029"
-			(at 161.29 82.55 0)
+			(at 161.29 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +7584,7 @@
 			)
 		)
 		(property "Value" "+3v3"
-			(at 161.29 75.184 0)
+			(at 161.29 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7772,7 +7594,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 78.74 0)
+			(at 161.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7783,7 +7605,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 78.74 0)
+			(at 161.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7794,7 +7616,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 161.29 78.74 0)
+			(at 161.29 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7808,8 +7630,8 @@
 			(uuid "0dbc03c8-6c39-41e3-9b4c-ea6065b27813")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR029")
 					(unit 1)
 				)
@@ -7818,7 +7640,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 167.64 31.75 0)
+		(at 167.64 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7828,7 +7650,7 @@
 		(dnp no)
 		(uuid "d24ba5ba-4095-409a-b122-7f37f4d8009e")
 		(property "Reference" "#PWR021"
-			(at 167.64 38.1 0)
+			(at 167.64 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7839,7 +7661,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 167.64 35.814 0)
+			(at 167.64 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7849,7 +7671,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 167.64 31.75 0)
+			(at 167.64 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7860,7 +7682,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 167.64 31.75 0)
+			(at 167.64 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7871,7 +7693,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 167.64 31.75 0)
+			(at 167.64 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7885,8 +7707,8 @@
 			(uuid "f2a20479-9bee-4f85-a4ab-27565c261a9d")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR021")
 					(unit 1)
 				)
@@ -8002,8 +7824,8 @@
 			(uuid "b7f886e9-fd78-4bac-8b5c-f60f83a8b890")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C15")
 					(unit 1)
 				)
@@ -8012,7 +7834,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 16.51 34.29 0)
+		(at 22.86 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8022,7 +7844,7 @@
 		(dnp no)
 		(uuid "ee69ec2a-6cc6-45db-8d3c-25b4f069a604")
 		(property "Reference" "#PWR027"
-			(at 16.51 40.64 0)
+			(at 22.86 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8033,7 +7855,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 16.51 38.354 0)
+			(at 22.86 38.354 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8043,7 +7865,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 16.51 34.29 0)
+			(at 22.86 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8054,7 +7876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 16.51 34.29 0)
+			(at 22.86 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8065,7 +7887,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 16.51 34.29 0)
+			(at 22.86 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8079,8 +7901,8 @@
 			(uuid "503f0f3e-4389-4c78-98e7-b0ec41118632")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR027")
 					(unit 1)
 				)
@@ -8089,7 +7911,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 55.88 104.14 0)
+		(at 62.23 104.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8099,7 +7921,7 @@
 		(dnp no)
 		(uuid "eee55b61-bb55-4ffb-91f4-49279d8f59f9")
 		(property "Reference" "#PWR026"
-			(at 55.88 110.49 0)
+			(at 62.23 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8110,7 +7932,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 55.88 108.204 0)
+			(at 62.23 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8120,7 +7942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 55.88 104.14 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8131,7 +7953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 55.88 104.14 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8142,7 +7964,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 55.88 104.14 0)
+			(at 62.23 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8156,8 +7978,8 @@
 			(uuid "843aad49-62ce-42c9-a8df-008d4e8c6ec8")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR026")
 					(unit 1)
 				)
@@ -8166,7 +7988,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 152.4 34.29 0)
+		(at 152.4 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8176,7 +7998,7 @@
 		(dnp no)
 		(uuid "f08d1a41-6865-4203-bcd8-fa1e5e286cc9")
 		(property "Reference" "#PWR032"
-			(at 152.4 40.64 0)
+			(at 152.4 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8187,7 +8009,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 38.354 0)
+			(at 152.4 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8197,7 +8019,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 34.29 0)
+			(at 152.4 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8208,7 +8030,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 34.29 0)
+			(at 152.4 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8219,7 +8041,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 152.4 34.29 0)
+			(at 152.4 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8233,8 +8055,8 @@
 			(uuid "1686fc3d-38b5-4d9c-a94a-f68e708772ec")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR032")
 					(unit 1)
 				)
@@ -8243,7 +8065,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDREF")
-		(at 139.7 34.29 0)
+		(at 139.7 33.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8253,7 +8075,7 @@
 		(dnp no)
 		(uuid "f98ac032-a974-4f52-81ea-eb0d37edc46f")
 		(property "Reference" "#PWR031"
-			(at 139.7 40.64 0)
+			(at 139.7 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,7 +8086,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 139.7 38.354 0)
+			(at 139.7 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8274,7 +8096,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 139.7 34.29 0)
+			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8285,7 +8107,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 139.7 34.29 0)
+			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8296,7 +8118,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDREF\" , reference supply ground"
-			(at 139.7 34.29 0)
+			(at 139.7 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8310,8 +8132,8 @@
 			(uuid "b0caa6e6-870b-43b9-9a85-8c61c199f3c8")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR031")
 					(unit 1)
 				)
@@ -8387,8 +8209,8 @@
 			(uuid "20b278c2-1c79-4f6d-9e44-a1f1139a203b")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "#PWR024")
 					(unit 1)
 				)
@@ -8504,17 +8326,12 @@
 			(uuid "ea23f2b5-0322-4e89-8dfc-687c10dee219")
 		)
 		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5600_DXL"
-				(path "/5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/4e7f5a37-015d-48ad-a539-413943d454a3"
 					(reference "C10")
 					(unit 1)
 				)
 			)
-		)
-	)
-	(sheet_instances
-		(path "/"
-			(page "3")
 		)
 	)
 )
