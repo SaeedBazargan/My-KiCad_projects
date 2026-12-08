@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "1.0"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "StepperDriver_DRV8825_EncoderAS5600_DXL.kicad_pro",
+    "filename": "StepperDriver_DRV8825_EncoderAS5047_DXL.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -660,18 +660,36 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "StepperDriver_DRV8825_EncoderAS5600_DXL.kicad_sch",
-        "name": "StepperDriver_DRV8825_EncoderAS5600_DXL",
+        "filename": "StepperDriver_DRV8825_EncoderAS5047_DXL.kicad_sch",
+        "name": "StepperDriver_DRV8825_EncoderAS5047_DXL",
         "uuid": "b11ac77f-a0c8-4f0c-b976-81ee116a2df9"
+      },
+      {
+        "filename": "drv8825.kicad_sch",
+        "name": "DRV8825",
+        "uuid": "af05b908-1498-467e-9767-4db95a6175e4"
+      },
+      {
+        "filename": "mcu_stm32f103c8t6.kicad_sch",
+        "name": "MCU_STM32F103c8t6",
+        "uuid": "5f1b2b0f-4773-4a1e-bf80-b241f3b70db0"
       }
     ],
-    "used_designators": "#PWR1-16,C1-7,R1-6,U1",
+    "used_designators": "#PWR1-38,C1-19,D1,FB1,P1-2,R1-18,U1-2,Y1-2",
     "variants": []
   },
   "sheets": [
     [
       "b11ac77f-a0c8-4f0c-b976-81ee116a2df9",
-      "StepperDriver_DRV8825_EncoderAS5600_DXL"
+      "StepperDriver_DRV8825_EncoderAS5047_DXL"
+    ],
+    [
+      "af05b908-1498-467e-9767-4db95a6175e4",
+      "DRV8825"
+    ],
+    [
+      "5f1b2b0f-4773-4a1e-bf80-b241f3b70db0",
+      "MCU_STM32F103c8t6"
     ]
   ],
   "text_variables": {},

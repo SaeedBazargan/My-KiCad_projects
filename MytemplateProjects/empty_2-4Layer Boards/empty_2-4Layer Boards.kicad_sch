@@ -1,0 +1,19 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "8ed38441-7d4e-4e89-870f-07e11c6dce38")
+	(paper "A4")
+	(title_block
+		(date "2026-12-08")
+		(rev "1.0")
+		(company "Saeed Bazargan (Sbzrgn)")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
