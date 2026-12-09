@@ -2974,10 +2974,6 @@
 		(uuid "cb7845c2-e1e6-4a9a-ab1f-167e18f1594b")
 	)
 	(no_connect
-		(at 43.18 55.88)
-		(uuid "d826ae98-8ee6-4aa2-bc73-b561b9a475ee")
-	)
-	(no_connect
 		(at 43.18 50.8)
 		(uuid "f329ea54-eef9-4f96-aa05-1ee220a43e17")
 	)
@@ -3181,16 +3177,6 @@
 			(color 40 40 40 1)
 		)
 		(uuid "314c11dc-cb1b-4d55-b99f-1b5e046f3316")
-	)
-	(wire
-		(pts
-			(xy 36.83 58.42) (xy 43.18 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31b66b51-b5fd-4125-9154-dc781ed5f21d")
 	)
 	(wire
 		(pts
@@ -3431,6 +3417,16 @@
 			(type default)
 		)
 		(uuid "6d0f6007-a70e-494c-a92d-ae1198b63d0a")
+	)
+	(wire
+		(pts
+			(xy 36.83 58.42) (xy 43.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7005d249-f4a1-493e-850b-3339da0b4cce")
 	)
 	(wire
 		(pts
@@ -3714,6 +3710,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 60.96) (xy 43.18 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0541acc-4671-483e-8a1e-a631519ca93a")
+	)
+	(wire
+		(pts
 			(xy 143.51 54.61) (xy 144.78 54.61)
 		)
 		(stroke
@@ -3825,6 +3831,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 55.88) (xy 43.18 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0c89c36-7129-4596-ad9b-d8e0bdb0b5f1")
+	)
+	(wire
+		(pts
 			(xy 161.29 77.47) (xy 161.29 78.74)
 		)
 		(stroke
@@ -3902,16 +3918,6 @@
 			(type default)
 		)
 		(uuid "e103290b-f2fc-48a1-b3ce-31077c5ce577")
-	)
-	(wire
-		(pts
-			(xy 36.83 60.96) (xy 43.18 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e22410a3-63c5-4ced-823a-95d6c3a25d27")
 	)
 	(wire
 		(pts
@@ -4230,7 +4236,7 @@
 		)
 		(uuid "283da290-fb10-41b9-b209-0fb06f6a0ea7")
 	)
-	(hierarchical_label "Encoder_B"
+	(hierarchical_label "USART_Rx_En"
 		(shape input)
 		(at 36.83 60.96 180)
 		(effects
@@ -4239,7 +4245,7 @@
 			)
 			(justify right)
 		)
-		(uuid "312e19a5-0cbb-4343-addc-9548b156c2e5")
+		(uuid "2c05ee41-eadf-442c-ac95-0dfc4268eafa")
 	)
 	(hierarchical_label "Encoder_MOSI"
 		(shape input)
@@ -4342,14 +4348,14 @@
 	)
 	(hierarchical_label "Encoder_A"
 		(shape input)
-		(at 36.83 58.42 180)
+		(at 36.83 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "80b47f15-b368-4c94-84d1-29e63da5434e")
+		(uuid "7ff03f12-7158-4f61-9aab-08047a962058")
 	)
 	(hierarchical_label "Motor_M0"
 		(shape input)
@@ -4383,6 +4389,17 @@
 			(justify left)
 		)
 		(uuid "b6cc4646-9d46-4f88-9f46-378b2cd4168c")
+	)
+	(hierarchical_label "Encoder_B"
+		(shape input)
+		(at 36.83 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bc054080-bdfb-402a-948a-84bd04f232e7")
 	)
 	(hierarchical_label "Motor_Direction"
 		(shape input)

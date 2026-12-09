@@ -665,7 +665,7 @@
         "uuid": "b11ac77f-a0c8-4f0c-b976-81ee116a2df9"
       }
     ],
-    "used_designators": "#PWR1-55,C1-31,D1-2,FB1-2,P1-3,R1-25,U1-3,Y1-3",
+    "used_designators": "#PWR1-86,C1-33,D1-2,FB1-2,Molex1-3,P1-3,R1-25,U1-6,UP1,Y1-3",
     "variants": []
   },
   "sheets": [
@@ -684,6 +684,22 @@
     [
       "db5ea430-6335-4a61-82fc-bf285adf6d94",
       "AS5047"
+    ],
+    [
+      "44ff649c-afac-4861-9a70-56b8d1348360",
+      "Max485_RS485"
+    ],
+    [
+      "a5c1c860-608a-4a7b-9983-e2758772611e",
+      "Connectors"
+    ],
+    [
+      "603c1984-65a0-4f18-81f7-2a56f5c23ed6",
+      "Power"
+    ],
+    [
+      "700c488e-9380-48bc-9be0-a995a1e521fd",
+      "ACS712"
     ]
   ],
   "text_variables": {},
