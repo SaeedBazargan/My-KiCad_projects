@@ -398,7 +398,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:uA7805"
+		(symbol "Regulator_Linear:L7805"
 			(pin_names
 				(offset 0.254)
 			)
@@ -417,7 +417,7 @@
 					)
 				)
 			)
-			(property "Value" "uA7805"
+			(property "Value" "L7805"
 				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -441,7 +441,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ua78.pdf"
+			(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf"
 				(at 0 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -452,7 +452,7 @@
 					)
 				)
 			)
-			(property "Description" "Positive 1A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263"
+			(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263/TO-252"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -463,7 +463,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Voltage Regulator 1A Positive"
+			(property "ki_keywords" "Voltage Regulator 1.5A Positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -474,7 +474,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?263* TO?220*"
+			(property "ki_fp_filters" "TO?252* TO?263* TO?220*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -485,7 +485,7 @@
 					)
 				)
 			)
-			(symbol "uA7805_0_1"
+			(symbol "L7805_0_1"
 				(rectangle
 					(start -5.08 1.905)
 					(end 5.08 -5.08)
@@ -498,7 +498,7 @@
 					)
 				)
 			)
-			(symbol "uA7805_1_1"
+			(symbol "L7805_1_1"
 				(pin power_in line
 					(at -7.62 0 0)
 					(length 2.54)
@@ -2273,6 +2273,91 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Linear:L7805")
+		(at 91.44 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27180f45-d5eb-4070-982a-473de51c4318")
+		(property "Reference" "U5"
+			(at 91.44 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L7805"
+			(at 91.44 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
+			(at 92.075 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/41/4f/b3/b0/12/d4/47/88/CD00000444.pdf/files/CD00000444.pdf/jcr:content/translations/en.CD00000444.pdf"
+			(at 91.44 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 1.5A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263/TO-252"
+			(at 91.44 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c31d9374-0376-475f-b130-5ef504eb4436")
+		)
+		(pin "3"
+			(uuid "7a6c6fb6-2e6c-4922-adb3-7cfe920abde9")
+		)
+		(pin "2"
+			(uuid "e9c14382-93f1-4295-a912-4750191f6483")
+		)
+		(instances
+			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
+				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/603c1984-65a0-4f18-81f7-2a56f5c23ed6"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GNDREF")
 		(at 91.44 72.39 0)
 		(unit 1)
@@ -3927,91 +4012,6 @@
 			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
 				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/603c1984-65a0-4f18-81f7-2a56f5c23ed6"
 					(reference "#PWR066")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:uA7805")
-		(at 91.44 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dfe6bc20-8aa7-42c9-9e31-f1e8db2c2d7e")
-		(property "Reference" "U5"
-			(at 91.44 57.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "uA7805"
-			(at 91.44 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-263-2"
-			(at 92.075 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ua78.pdf"
-			(at 91.44 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Positive 1A 35V Linear Regulator, Fixed Output 5V, TO-220/TO-263"
-			(at 91.44 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0932cbcc-e418-48ee-bcfc-7e4d9cf9ed55")
-		)
-		(pin "3"
-			(uuid "17108a21-20fe-4773-a578-7546156dcf58")
-		)
-		(pin "2"
-			(uuid "6727a768-c043-42da-93f2-6d421a59455b")
-		)
-		(instances
-			(project "StepperDriver_DRV8825_EncoderAS5047_DXL"
-				(path "/b11ac77f-a0c8-4f0c-b976-81ee116a2df9/603c1984-65a0-4f18-81f7-2a56f5c23ed6"
-					(reference "U5")
 					(unit 1)
 				)
 			)

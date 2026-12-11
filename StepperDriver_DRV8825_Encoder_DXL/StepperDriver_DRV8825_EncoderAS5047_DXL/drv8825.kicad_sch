@@ -3754,7 +3754,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DRV8825:PWP28_5P18X3P1"
+		(property "Footprint" "PWP28_5P18X3P1"
 			(at 78.74 63.5 0)
 			(hide yes)
 			(show_name no)

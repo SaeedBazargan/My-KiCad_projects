@@ -1546,7 +1546,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "1aed5acb-9c2d-482b-8ef7-a5c5f6e3dda9")
 		(property "Reference" "R16"
 			(at 124.46 58.928 0)
@@ -2398,7 +2398,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "f28d24a0-0795-4ed6-8bd4-96154148ea26")
 		(property "Reference" "R15"
 			(at 124.46 69.088 0)

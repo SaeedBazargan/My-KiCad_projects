@@ -2950,28 +2950,28 @@
 		(uuid "09d4e3e3-4219-4685-a149-000679626743")
 	)
 	(no_connect
-		(at 78.74 66.04)
-		(uuid "20a0a211-8dee-41ed-8785-88fd16c04427")
+		(at 78.74 53.34)
+		(uuid "47a585d6-f120-4083-b036-54ff90805fdd")
+	)
+	(no_connect
+		(at 78.74 48.26)
+		(uuid "543866c8-1a51-4013-8f8a-25549155b17f")
 	)
 	(no_connect
 		(at 43.18 48.26)
 		(uuid "54a2fb3c-4b79-4a99-a75a-dfb953ae3437")
 	)
 	(no_connect
-		(at 78.74 35.56)
-		(uuid "5a0fbb95-c9ae-4a0c-9546-ed8e719a4e44")
+		(at 43.18 93.98)
+		(uuid "71c0f0a4-5933-4124-b7f8-fc7ab23f4d36")
 	)
 	(no_connect
 		(at 78.74 33.02)
 		(uuid "78fe0124-8a55-4791-b34d-d97d9a5a930a")
 	)
 	(no_connect
-		(at 43.18 86.36)
-		(uuid "9497c2d4-bfb4-4a95-9a07-07872f90eebd")
-	)
-	(no_connect
-		(at 43.18 78.74)
-		(uuid "cb7845c2-e1e6-4a9a-ab1f-167e18f1594b")
+		(at 78.74 50.8)
+		(uuid "b1160e0c-6d44-418c-9588-a84e9c29c4b9")
 	)
 	(no_connect
 		(at 43.18 50.8)
@@ -3066,16 +3066,6 @@
 			(type default)
 		)
 		(uuid "128053c9-d980-4457-ba63-e4c032821581")
-	)
-	(wire
-		(pts
-			(xy 78.74 53.34) (xy 87.5175 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "162f5e05-779d-4f0d-8a31-10cd63a228af")
 	)
 	(wire
 		(pts
@@ -3390,16 +3380,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 50.8) (xy 87.63 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6838d064-9ea4-41b8-a16a-34083532e817")
-	)
-	(wire
-		(pts
 			(xy 39.37 81.28) (xy 43.18 81.28)
 		)
 		(stroke
@@ -3420,7 +3400,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 58.42) (xy 43.18 58.42)
+			(xy 36.83 73.66) (xy 43.18 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3490,6 +3470,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 58.42) (xy 43.18 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fc2111c-a1fb-4da9-b633-fd52a113038c")
+	)
+	(wire
+		(pts
 			(xy 78.74 45.72) (xy 87.63 45.72)
 		)
 		(stroke
@@ -3527,6 +3517,16 @@
 			(type default)
 		)
 		(uuid "8282991c-f105-4b8c-97d4-f9591ca28a2c")
+	)
+	(wire
+		(pts
+			(xy 39.37 86.36) (xy 43.18 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "831c329b-3d8d-45f8-baa4-f8479bccf7bc")
 	)
 	(wire
 		(pts
@@ -3580,7 +3580,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 73.66) (xy 43.18 73.66)
+			(xy 36.83 78.74) (xy 43.18 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3761,23 +3761,13 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 71.12) (xy 43.18 71.12)
+			(xy 85.09 66.04) (xy 78.74 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "afc8ebf3-5b44-48a2-9610-367e9594f70b")
-	)
-	(wire
-		(pts
-			(xy 39.37 93.98) (xy 43.18 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2f6e6c5-1049-45e0-b5ad-e636f25f98e4")
 	)
 	(wire
 		(pts
@@ -3831,7 +3821,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 55.88) (xy 43.18 55.88)
+			(xy 36.83 71.12) (xy 43.18 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3858,6 +3848,16 @@
 			(type default)
 		)
 		(uuid "c355c7fa-7296-4d90-8e25-361c98e8a5ec")
+	)
+	(wire
+		(pts
+			(xy 78.74 35.56) (xy 87.63 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6337788-5aa9-4665-b1f6-06d3b2386d03")
 	)
 	(wire
 		(pts
@@ -3901,13 +3901,13 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 48.26) (xy 87.63 48.26)
+			(xy 36.83 55.88) (xy 43.18 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4c979d8-64ee-43ff-b1e3-a0a54898be77")
+		(uuid "d49eb30c-8f55-45ff-86ed-0ed347c2ddfe")
 	)
 	(wire
 		(pts
@@ -4205,14 +4205,25 @@
 	)
 	(hierarchical_label "Encoder_CS"
 		(shape input)
-		(at 36.83 71.12 180)
+		(at 85.09 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0aef4f6f-cc80-4108-ab41-e2b2cbf6f510")
+	)
+	(hierarchical_label "Motor_En"
+		(shape input)
+		(at 36.83 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "0aef4f6f-cc80-4108-ab41-e2b2cbf6f510")
+		(uuid "0e5b7e84-c5d8-487a-b6e2-70826fc1f6bb")
 	)
 	(hierarchical_label "USART_Tx"
 		(shape input)
@@ -4224,17 +4235,6 @@
 			(justify right)
 		)
 		(uuid "11b07c43-6b83-4f6e-bd36-a7cc6dd3508d")
-	)
-	(hierarchical_label "Motor_Home"
-		(shape input)
-		(at 87.5175 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "283da290-fb10-41b9-b209-0fb06f6a0ea7")
 	)
 	(hierarchical_label "USART_Rx_En"
 		(shape input)
@@ -4260,18 +4260,29 @@
 	)
 	(hierarchical_label "Motor_M1"
 		(shape input)
-		(at 39.37 91.44 180)
+		(at 87.63 40.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "43fa9192-8fec-4d14-b4d1-2de7ea3401a3")
 	)
+	(hierarchical_label "Motor_Home"
+		(shape input)
+		(at 87.63 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "44b11d19-a7ed-492e-ab52-1c4f339f2d1c")
+	)
 	(hierarchical_label "Motor_Step"
 		(shape input)
-		(at 87.63 48.26 0)
+		(at 87.63 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4280,29 +4291,18 @@
 		)
 		(uuid "4ada50dc-2db3-4b67-ad06-fe7fc4a78f60")
 	)
-	(hierarchical_label "Motor_En"
-		(shape input)
-		(at 87.63 50.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4b315ae7-a3f2-48c0-9502-fba85032fe6c")
-	)
 	(hierarchical_label "Motor_Reset"
 		(shape input)
-		(at 87.63 43.18 0)
+		(at 39.37 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "5a03d46a-6606-485b-b23c-5a5838988a0b")
 	)
-	(hierarchical_label "Encoder_V"
+	(hierarchical_label "Encoder_U"
 		(shape input)
 		(at 36.83 76.2 180)
 		(effects
@@ -4315,18 +4315,18 @@
 	)
 	(hierarchical_label "Motor_Sleep"
 		(shape input)
-		(at 87.63 40.64 0)
+		(at 39.37 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "6e178269-706a-4d28-9d34-cd896af13238")
 	)
-	(hierarchical_label "Encoder_U"
+	(hierarchical_label "Encoder_V"
 		(shape input)
-		(at 36.83 73.66 180)
+		(at 36.83 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4346,9 +4346,9 @@
 		)
 		(uuid "7b801b56-e2ae-4194-ba3b-1e76bf4a36bb")
 	)
-	(hierarchical_label "Encoder_A"
+	(hierarchical_label "Encoder_B"
 		(shape input)
-		(at 36.83 55.88 180)
+		(at 36.83 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4357,14 +4357,14 @@
 		)
 		(uuid "7ff03f12-7158-4f61-9aab-08047a962058")
 	)
-	(hierarchical_label "Motor_M0"
+	(hierarchical_label "Motor_M2"
 		(shape input)
-		(at 39.37 88.9 180)
+		(at 87.63 38.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "82538ba3-00b8-4156-ac9e-8cbe02321506")
 	)
@@ -4390,9 +4390,9 @@
 		)
 		(uuid "b6cc4646-9d46-4f88-9f46-378b2cd4168c")
 	)
-	(hierarchical_label "Encoder_B"
+	(hierarchical_label "Encoder_A"
 		(shape input)
-		(at 36.83 58.42 180)
+		(at 36.83 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4403,23 +4403,23 @@
 	)
 	(hierarchical_label "Motor_Direction"
 		(shape input)
-		(at 87.63 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c54203b9-0c2a-435f-8eee-f8f4d855b479")
-	)
-	(hierarchical_label "Motor_M2"
-		(shape input)
-		(at 39.37 93.98 180)
+		(at 36.83 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
+		)
+		(uuid "c54203b9-0c2a-435f-8eee-f8f4d855b479")
+	)
+	(hierarchical_label "Motor_M0"
+		(shape input)
+		(at 87.63 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
 		)
 		(uuid "d1a66ee4-5d4b-4c92-866e-fee0911a4a14")
 	)
@@ -4458,12 +4458,12 @@
 	)
 	(hierarchical_label "Motor_Fault"
 		(shape input)
-		(at 87.63 38.1 0)
+		(at 39.37 86.36 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "fc8a9312-5547-484d-8de8-e228a2dd0db4")
 	)
