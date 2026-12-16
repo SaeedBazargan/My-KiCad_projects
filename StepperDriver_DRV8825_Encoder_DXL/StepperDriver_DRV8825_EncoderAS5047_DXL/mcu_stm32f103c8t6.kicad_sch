@@ -4348,7 +4348,7 @@
 	)
 	(hierarchical_label "Encoder_B"
 		(shape input)
-		(at 36.83 71.12 180)
+		(at 36.83 73.66 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4392,7 +4392,7 @@
 	)
 	(hierarchical_label "Encoder_A"
 		(shape input)
-		(at 36.83 73.66 180)
+		(at 36.83 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
