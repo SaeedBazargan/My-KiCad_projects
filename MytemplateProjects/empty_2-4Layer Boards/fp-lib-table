@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Hole_2.7mm") (type "KiCad") (uri "/home/sbzrgn/Desktop/My-KiCad_projects/MytemplateProjects/MyHole_Lib/Hole_2.7mm.pretty") (options "") (descr ""))
+)
